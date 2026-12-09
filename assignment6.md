@@ -42,5 +42,6 @@ Clear the filters, then repeat the same steps with the Education column and then
 I used codex to assist with writing portions of the assignment and guiding me through the python script.
 
 
-flow charts attatched:
+flow charts attatched: https://docs.google.com/presentation/d/1YbZQ9jRI37a9KVsu4qO7gopVggUOZHHY1I79BYQUJhY/edit?usp=sharing
+
 
